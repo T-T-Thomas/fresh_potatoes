@@ -32,5 +32,6 @@ export interface Movie {
   audienceRating: AudienceRating;
   releaseDate: string;
   imageUrl: string | null;
+  averageRating?: number | null;
   reviews?: Review[] | null;
 }
